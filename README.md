@@ -1,5 +1,6 @@
 # Makerbox
-
+[![Makerbox testing](https://github.com/Fabian-A-L-T/Makerbox/actions/workflows/testing.yml/badge.svg)](https://github.com/Fabian-A-L-T/Makerbox/actions/workflows/testing.yml)
+[![Makerbox build](https://github.com/Fabian-A-L-T/Makerbox/actions/workflows/build.yml/badge.svg)](https://github.com/Fabian-A-L-T/Makerbox/actions/workflows/build.yml)
 ## Introducción
 
 <img style="width: 15%; display: block; margin: auto;" src="images/logo.png">
